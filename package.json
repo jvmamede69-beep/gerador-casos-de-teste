@@ -1,0 +1,16 @@
+{
+  "name": "gerador-casos-de-teste",
+  "version": "1.0.0",
+  "description": "Gerador de casos de teste de QA a partir de histórias de usuário, com IA (API da Anthropic), modo demonstração e exportação para CSV e Markdown.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "João Vitor Mamede de Araújo",
+  "license": "MIT"
+}

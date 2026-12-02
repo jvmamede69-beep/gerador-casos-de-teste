@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Casos de Teste</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Gerador de Casos de Teste</h1>
+      <span id="modo" class="modo">...</span>
+    </header>
+    <p class="sub">Cole uma história de usuário ou requisito e receba casos de teste prontos.</p>
+
+    <label for="historia">História de usuário</label>
+    <textarea id="historia" rows="5" maxlength="2000"
+      placeholder="Ex.: Como usuário, quero fazer login com e-mail e senha para acessar minha conta."></textarea>
+
+    <div class="acoes">
+      <button id="gerar" type="button">Gerar casos de teste</button>
+      <button id="exemplo" type="button" class="secundario">Usar exemplo</button>
+    </div>
+
+    <p id="aviso" class="aviso" role="status"></p>
+
+    <section id="resultado" hidden>
+      <div class="barra">
+        <h2 id="titulo-resultado"></h2>
+        <div class="exportar">
+          <button id="baixar-csv" type="button" class="secundario">Baixar CSV</button>
+          <button id="baixar-md" type="button" class="secundario">Baixar Markdown</button>
+        </div>
+      </div>
+      <div id="casos"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
